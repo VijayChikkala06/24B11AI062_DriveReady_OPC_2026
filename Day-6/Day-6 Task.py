@@ -168,7 +168,8 @@ def conversation(state):
 def classify(state: RecruitingState) -> dict:
     messages = [("system", ROUTER), *conversation(state)]
     try:
-        label = llm.invoke(messages).content.strip()
+        # Normalise small format slips such as "Review." or "follow-up".
+        label = llm.invoke(messages).content.strip().strip(".'\"`").lower().replace("-", "_")
     except BadRequestError as error:
         # Groq can report a valid routing label inside a rejected intent tool call.
         body = error.body if isinstance(error.body, dict) else {}

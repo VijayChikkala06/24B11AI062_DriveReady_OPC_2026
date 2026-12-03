@@ -1,0 +1,11 @@
+question,must_include
+Which applicants show evidence for both required skills?,Candidate B|Candidate D
+Which two applicants should I review first?,Candidate D|Candidate B
+Which SQL work does B describe?,sales reports
+Where does D mention Excel?,Excel dashboards
+What required experience is unverified for A?,SQL
+Which candidates show Python experience?,Candidate C|Candidate D
+Are any applicants tied at the interview cutoff?,no
+Which later application deserves an early review?,Candidate D
+What should I ask C to verify their SQL experience?,SQL
+Who would enter the review pool if we had three slots?,Candidate A
